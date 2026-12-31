@@ -1,0 +1,151 @@
+NetworkUp | Chat Assistant, Copilot and AI Help Desk
+
+Where do I open NetworkUp Copilot? Menu path only.
+Dashboard → AI Assistant
+
+Where is the NetworkUp Chat Assistant?
+Open Dashboard under HOME and select the floating AI Assistant button. NetworkUp Copilot opens in a panel on the right. The button can be dragged, so its position can change.
+
+Where is AI Help Desk? Give the menu path only.
+AI Workspace → Quick Actions → AI Help Desk
+
+How do I get to AI Help Desk from the sidebar?
+Under AI COPILOT, open AI Workspace. Scroll to Quick Actions and select AI Help Desk for setup and workflow guidance.
+
+Are AI Help Desk and Copilot the same screen?
+AI Help Desk opens a full page with Help Topics and an Ask AI... field. The floating AI Assistant button opens a side panel with Ask NetworkUp Copilot... at the bottom.
+
+What is the direct link to AI Help Desk?
+Sign in and open https://app.networkup.io/#/ai-workspace/help-desk
+
+Which topics are in AI Help Desk?
+Under Help Topics, choose Campaigns, Outreach, Leads, Integrations, Billing or API. Recent Questions includes common setup and troubleshooting prompts.
+
+Where can I find the tools in Copilot?
+Select the plus beside the message field for AI Capabilities & Actions. On the welcome screen, look under AI CAPABILITIES for shortcuts.
+
+Where do I type a question in Copilot?
+Use Ask NetworkUp Copilot... at the bottom of the right panel. Enter your question and use the send arrow. For voice input, select the microphone beside the message field.
+
+What shortcuts does NetworkUp Copilot show?
+Company Research, Meeting Prep, Campaign Generation, Conversation Analysis, Buying Signals, Weekly Report and Pricing & Docs.
+
+Where are the suggested prompts in Copilot?
+Look under COMMON QUESTIONS on the Copilot welcome screen for app guidance, campaign setup, CRM & Webhooks and campaign troubleshooting.
+
+Where is my Copilot chat history?
+Dashboard → AI Assistant → Chat History
+
+How do I start a new conversation in Copilot?
+Use New Chat in the panel header. If Chat History is empty, you can also select Start New Chat.
+
+Where is the human support button?
+Dashboard → AI Assistant → Escalate to Human Support
+
+How do I close NetworkUp Copilot?
+Use the X labelled Close Copilot at the top right of the panel.
+
+I can't see the floating chat button on my current page. Where can I go?
+Return to Dashboard from the left sidebar and look for the movable AI Assistant button. For a full help page, open AI Workspace → Quick Actions → AI Help Desk.
+
+What if Copilot answers a previous question instead?
+Start a New Chat and ask the latest question on its own. If the answer is still unrelated, share the question and a redacted example through human support.
+
+What does NetworkUp Chat Assistant do?
+It answers questions about NetworkUp from available product guides and FAQs. Use it to understand features, plan a workflow or troubleshoot a step.
+
+How do I ask for a menu path without extra explanation?
+Name the feature and ask for the menu path only. For example, "Where is AI Help Desk? Give the menu path only." The path is AI Workspace → Quick Actions → AI Help Desk.
+
+How do I ask a question?
+Type your request or choose a suggested question. Include the tool name, what you want to do and what you see. Ask one focused question at a time.
+
+What is a good example of a support question?
+Try "In Engagement Automation my sender is connected, but the workflow won't activate. What should I check?" Include the error wording without private details.
+
+Can Chat Assistant explain NetworkUp terminology?
+Yes. Ask about terms such as action words, hooks, lead magnets or calls to action. Include the feature name if a term has several meanings.
+
+Which NetworkUp AI tool do I need?
+For a post, use AI Content Studio. For one lead, use Write Outreach in AI Workspace. For replies to post comments, use Engagement Automation. Open Copilot for guidance.
+
+Can Chat Assistant do the work in my account?
+Chat can explain how to complete a task. Use the relevant NetworkUp tool to send a message, start an automation, publish content or change settings.
+
+What topics can I ask NetworkUp Chat Assistant about?
+Examples include finding and organizing leads, campaign steps, personalization, inbox workflows, content creation, integrations, account setup and analytics.
+
+How do I use the suggested questions?
+Choose a question to send that example to the assistant. For a different company, audience or objective, type your own version instead.
+
+Can Chat Assistant help with company research?
+Share a brief public description of the company and your goal. Ask what to investigate before reaching out. Verify current company news separately.
+
+Can it prepare me for a meeting?
+Give the attendee's role, the purpose of the meeting and the outcome you want. Ask for discovery questions. Chat does not automatically read your calendar or CRM.
+
+Can Chat Assistant help plan a campaign?
+Choose Campaign Generation in Copilot and describe your audience, offer and goal. Ask for a sequence, then review it in Campaigns before activation.
+
+Can it analyze a conversation?
+Provide a short, anonymized excerpt and ask what objection the lead raised or how to respond. Do not assume the chat can read your inbox or speak on your behalf.
+
+Can Chat Assistant identify buying signals?
+Describe an event, such as a prospect requesting a demo, and ask what to clarify. One event alone cannot prove buying intent. Chat does not continuously monitor prospects.
+
+Can it prepare a weekly report?
+Supply non-sensitive totals and the date range. Ask for help interpreting changes. Check actual results in Analytics. Chat does not automatically fetch or schedule weekly reports.
+
+Can the assistant explain pricing and plans?
+Choose Pricing & Docs in Copilot for plan information. Check the current pricing page and ADMINISTRATION → Billing for the terms relevant to your account.
+
+Where does Chat Assistant get its answers?
+It searches the available NetworkUp knowledge documents for relevant passages and uses them to draft an answer. Its coverage depends on what those documents contain.
+
+Can Chat Assistant check my subscription or payment?
+It cannot confirm an individual payment or change your subscription through a general chat reply. Use your account's billing information or contact support.
+
+What does Sources mean below an answer?
+Sources identify the documents used to answer the question. A source name does not mean that the assistant has checked your live account.
+
+Why does Chat Assistant say it is not confident?
+The available guides may lack details about the question. Name the feature and describe the step you are on. Use the headset in the panel header if you need human support.
+
+What if an answer looks outdated?
+Check the product screen or official guides. Tell support which feature, answer and source appear inconsistent. Avoid acting on an uncertain answer.
+
+Can I save a conversation?
+Open Chat History to see which conversations are saved for your account. If you need an exact copy, keep the important text before leaving a temporary session.
+
+How do I find an earlier conversation?
+Open NetworkUp Copilot and select the clock icon labelled Chat History in the header. Use the same account, then choose the saved conversation you want to read.
+
+Does Chat Assistant remember earlier messages?
+A saved conversation lets you reread the thread. For a follow-up, repeat the important facts in the new question because the assistant may only use the current message.
+
+Can I rename or delete a saved chat?
+Where history controls are available, rename the conversation to find it later or delete it to remove the thread. Save important text before deleting.
+
+How do I contact a human through Chat Assistant?
+Select the headset icon labelled Escalate to Human Support in the Copilot header. Follow any prompts and look for confirmation that your request was received.
+
+What does Pending Human mean?
+The conversation is awaiting human attention. Check the thread for a reply. A pending status does not guarantee an immediate response or a set response time.
+
+Why can't I send another chat message?
+A closed or escalated conversation may stop accepting new AI questions. Check its status and look for a support reply. Start a new chat for an unrelated question.
+
+Why do I need to sign in again?
+Saved conversations are tied to your account. If the session has expired, sign in again with the same account. If the thread is still missing, contact support.
+
+What if the Chat Assistant fails to respond?
+Keep a copy of your question, check your connection and retry once. If it continues, report the approximate time, feature and exact error with sensitive details removed.
+
+How do I reach NetworkUp support if there is no Contact Support option in chat?
+Email support@networkup.io. Describe the problem and what you expected. Remove private details from screenshots.
+
+What should I avoid sharing in chat?
+Keep passwords, access tokens, verification codes, private prospect information and payment details out of messages. Use fictional names or a redacted example when asking for help.
+
+Can I ask Chat Assistant to compare NetworkUp with another tool?
+Name the other product and the feature you care about. Verify details with both providers.

@@ -1,0 +1,151 @@
+NetworkUp | Engagement Automation for LinkedIn posts
+
+Where do I find Engagement Automation? Menu path only.
+AUTOMATION → Engagement Automation
+
+Where is Post Engagement Automation or Inbound Automation?
+In the left sidebar under AUTOMATION, select Engagement Automation just below AI Content Studio. This is where you set up follow-ups for LinkedIn post comments.
+
+Where do I create an engagement automation?
+Engagement Automation → New Automation
+
+Where is the New Automation button?
+Open Engagement Automation. Select + New Automation at the top right beside Overall Analytics. If the list is empty, you can also use Create Your First Automation.
+
+Where do I paste my LinkedIn post URL?
+In Engagement Automation → New Automation → Basic Info, enter the automation name and the link to the post. Choose Next to continue.
+
+What are the steps in the engagement automation setup?
+Basic Info → Target Words → Reply Flow → Sender Profile → Final Review
+
+Where can I set comment keywords?
+Engagement Automation → New Automation → Target Words
+
+Where do I set up a comment reply or direct message?
+Choose Reply Flow, step 3 of New Automation, after Target Words. Review the wording for each follow-up you plan to use.
+
+Where do I choose the LinkedIn sender account for an automation?
+Engagement Automation → New Automation → Sender Profile
+
+Where do I check the settings before starting an automation?
+Use Final Review, step 5 of New Automation. Check the post, target words, reply flow and sender profile before activation.
+
+Where is the engagement analytics dashboard?
+Engagement Automation → Overall Analytics
+
+How do I find a particular automation?
+Open Engagement Automation. Use the search field above the table to look up a name, status or keyword. Check the Matched and Status columns for the correct row.
+
+Why does the analytics page say Inbound Automations?
+Overall Analytics uses the heading "Inbound Automations — Overall Analytics" for the results of Engagement Automation.
+
+Where do I download the automation results?
+Engagement Automation → Overall Analytics → Export CSV
+
+Where do I filter engagement results?
+Open Engagement Automation → Overall Analytics. Choose 1 day, 1 week or 1 month. Use All Automations to narrow the view to a particular workflow.
+
+Which refresh button should I use?
+Use Refresh on Engagement Automation for the workflow list. In Overall Analytics, choose Refresh Metrics to update the displayed results.
+
+What does Overall Analytics track?
+Engagement Automation shows Comments Matched, Connections Accepted, Direct Messages Sent, Comment Replies Sent and Direct Replies over time. A matching comment alone does not confirm delivery.
+
+What does Engagement Automation do?
+NetworkUp can match comments on a LinkedIn post and follow up with a public reply or direct message. You choose the post, target words, reply flow and sender.
+
+How is inbound automation different from a campaign?
+Post Engagement Automation starts with activity on a post. A campaign starts with a chosen audience and a sequence of outreach steps.
+
+How do I set up Post Engagement Automation in NetworkUp?
+Name the workflow, add the LinkedIn post link, set target words, prepare the reply flow and choose the sender profile. Review the details before activating.
+
+What is the direct link to Engagement Automation?
+Sign in and open https://app.networkup.io/#/engagement-automation
+
+Why is my LinkedIn post URL rejected?
+Engagement Automation needs a link to a specific post. Open the original post and copy its direct link. A profile, company page or search results link will not identify the post.
+
+What are target words or action words?
+They are terms Engagement Automation looks for in comments. For a post offering a checklist, use "checklist" as a target word to identify people requesting it.
+
+Does every comment qualify?
+If target words are set, an unrelated comment may be skipped. Choose distinctive terms. A broad word such as "yes" can match people who were answering a different question.
+
+What do I need before starting an automation?
+Have the source post link, a connected LinkedIn sender in your workspace and a message template ready. A connection note is optional.
+
+What is the reply flow in Engagement Automation?
+The reply flow defines how to follow up. An existing connection can move to messaging. Someone outside your network may first need to accept a connection request.
+
+Do likes and comments work the same way?
+The comment trigger checks the words someone wrote. A like has no text to match. Only expect likes to trigger a workflow if it explicitly offers that option.
+
+Why has a lead received a connection request but no message?
+Check the connection status. If the invitation is pending, the message step may be waiting for acceptance. Avoid sending a duplicate invitation.
+
+Can I edit an automation?
+Where editing is available, pause an active workflow first. Review the name, post link, target words, sender and templates before reactivating.
+
+Can Engagement Automation personalize a message?
+Use available fields such as {{first_name}}, {{last_name}}, {{full_name}} and {{company}}. If a value is missing, the space may be blank. Make sure the sentence still reads naturally.
+
+What happens if I leave action words empty?
+If the form allows an empty list, the keyword filter no longer narrows the comments. Add a specific target word if you only want relevant requests.
+
+How do a connection note and a message differ?
+The optional note accompanies an invitation. The message is the follow-up for a connected lead. Engagement Automation requires a message template before activation.
+
+How long can the connection note be?
+Keep the note template within 300 characters. Check the final text after names are inserted and follow any lower limit shown for your LinkedIn account.
+
+What is a good example of a post engagement reply?
+For a post offering a hiring checklist, choose "checklist" as the trigger. A follow-up could say, "Thanks for asking about the hiring checklist. Here's the link you requested." Add the real link before launch.
+
+How does AI use a comment?
+When comment personalization is available, AI can adapt your base message to what the person wrote. Write a complete template that also works without AI.
+
+Will the automation attach my promised resource?
+Include the correct link or delivery instructions in your message. A keyword alone does not supply a file.
+
+Which sender profile should I choose?
+In step 4, Sender Profile, select the LinkedIn account that should contact prospects. Confirm the workspace and sender identity at Final Review.
+
+What do Draft, Active and Paused mean?
+A draft is saved for editing. An active automation can process eligible interactions. A paused automation is on hold. Activation alone does not confirm that a particular message was sent.
+
+Why can't I activate my automation?
+Check the post URL, required fields and message template. The sender must be healthy. Resolve any warning or restriction on that account before trying again.
+
+Where can I check engagement results?
+Use Engagement Automation → Overall Analytics for totals. For an individual prospect, check the workflow's lead activity and connection status where available.
+
+How do I stop an automation temporarily?
+Pause it and verify its status. Review the settings before reactivating. Pausing does not recall messages that have already been delivered.
+
+How do I read engagement lead statuses?
+Pending means the lead awaits a step. Connection Sent and Connection Accepted refer to the invitation. Message Sent records outreach. Replied indicates a response.
+
+What happens when someone replies?
+Engagement Automation stops the follow-up sequence for that lead once the reply is detected. Review the conversation and respond personally if needed.
+
+Why are there no new leads in my engagement automation?
+Check that the workflow is active, the post is accessible to the sender and the interactions match your criteria. Compare recent comments with the configured target words.
+
+How do I exclude a prospect from an automation?
+If the workflow offers lead controls, remove the person or mark them as the wrong person. Pause the workflow if all outreach needs to stop.
+
+How do I report an engagement issue?
+Share the workflow name, approximate time, status and a redacted error with support. Omit private messages and login details. If the wrong sender or audience is involved, pause the workflow first.
+
+Why is an engagement message delayed?
+Review the lead's connection status, sender health and activity log. A pending task, an account limit or a failed step can delay outreach.
+
+What is the difference between a lead's connection status and automation status?
+Connection status tells you whether you are connected on LinkedIn. Automation status tells you whether the workflow is running. A pending invitation can belong to an active workflow.
+
+Can I delete an engagement automation?
+Yes. Confirm the workflow name and save any records you still need first. Use pause if you may want to restart it later.
+
+Does Completed mean the lead replied?
+Completed means the sequence ended. Look for a recorded reply before treating the lead as responsive.

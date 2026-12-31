@@ -52,6 +52,7 @@ export async function sendAdminMessageController(
 ): Promise<void> {
   try {
     const { id } = req.params;
+    const idString = typeof id === "string" ? id : id[0];
     const { content } = req.body;
 
     if (!content || typeof content !== "string") {
@@ -63,7 +64,7 @@ export async function sendAdminMessageController(
     }
 
     const conversation = await prisma.conversation.findFirst({
-      where: { id },
+      where: { id: idString },
     });
 
     if (!conversation) {
@@ -73,14 +74,14 @@ export async function sendAdminMessageController(
 
     const adminMessage = await prisma.message.create({
       data: {
-        conversationId: id,
+        conversationId: idString,
         role: "ASSISTANT",
         content,
       },
     });
 
     await prisma.conversation.update({
-      where: { id },
+      where: { id: idString },
       data: { updatedAt: new Date() },
     });
 

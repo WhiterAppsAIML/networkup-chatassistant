@@ -1,0 +1,172 @@
+NetworkUp | Content Assistant and AI Content Studio
+
+Where is Write Space in NetworkUp?
+Open AI Content Studio in the left sidebar. Writespace is the middle tab at the top, between Content Builder and Planner.
+
+Why can't I see Writespace in the sidebar?
+Writespace is a tab inside AI Content Studio. Look under AUTOMATION for AI Content Studio, then select Writespace.
+
+Where do I find my saved posts?
+AI Content Studio → Writespace
+
+Where is Content Assistant on the dashboard?
+In the left sidebar under AUTOMATION, select AI Content Studio between Campaigns and Engagement Automation.
+
+Where can I edit or copy a saved post?
+In AI Content Studio → Writespace, find the post card. Use View post to read it, Edit post to revise it or Copy post to reuse the text. Delete post removes it.
+
+Where do I create a LinkedIn post? Menu path only.
+AI Content Studio → Content Builder → Post Builder
+
+How do I find older posts in Writespace?
+Open AI Content Studio → Writespace and use Previous or Next to move between pages of saved posts.
+
+Where is Create New Post?
+AI Content Studio → Writespace → Create New Post
+
+Where is the schedule button?
+Open AI Content Studio → Planner and choose Schedule Post. From a saved post in Writespace, use Plan on its card.
+
+Where can I see scheduled LinkedIn posts?
+AI Content Studio → Planner
+
+Why is my post missing from Planner?
+Select Refresh posts in Planner and check the connected LinkedIn account. A saved post in Writespace may still need to be scheduled.
+
+Where is the post preview?
+Open AI Content Studio → Content Builder. The form is on the left and Preview is on the right. Use Copy above the preview to copy the generated text.
+
+How do I use Lead Resource?
+Under Content Type on the left, select Lead Resource. Choose Resource Type, add Prospect Context and a Call-to-Action (CTA), choose Language and select Generate Content. Review the Preview.
+
+Which resource types can I choose in Content Builder?
+Lead Resource offers Strategic Checklist, Expert Insights, Deep Dive & Logic, Narrative Journey, Thought Leadership and Customer Success Story.
+
+Is Writespace the same as AI Workspace?
+Writespace holds posts in AI Content Studio. AI Workspace is a separate sidebar item with Quick Actions such as Write Outreach.
+
+Where did the angle and hook steps go?
+Post Builder lets you generate a preview from the form. If you see a guided draft with angle and hook choices, select an angle first, then an opening line.
+
+Where do I create a lead magnet or lead resource?
+AI Content Studio → Content Builder → Lead Resource
+
+How do I create my first post with Content Assistant?
+In AI Content Studio → Content Builder, select Post Builder under Content Type. Choose Outreach Type, add Prospect Context and Target Audience, set Language and Tone, then select Generate Content.
+
+What is the link to AI Content Studio?
+https://app.networkup.io/#/ai-content-studio opens the studio after sign-in. Choose the Writespace tab for saved posts or Planner for scheduled posts.
+
+What is NetworkUp Content Assistant?
+NetworkUp's AI Content Studio helps you turn a topic into a LinkedIn post or a lead resource. Use Content Builder to draft, Writespace to revisit posts and Planner to schedule them.
+
+Which NetworkUp tool should I use for a direct message?
+Use Write Outreach for a personalized email or LinkedIn message to one lead. Choose Content Assistant for a post aimed at an audience.
+
+What should I include in experience notes?
+Add an example, what changed and what you learned to Prospect Context or your experience notes. Leave out private client details and use only verified figures.
+
+What is an angle in Content Assistant?
+An angle is a perspective on your topic. Guided drafts can offer five approaches based on a mistake, a surprise, a framework, a contrarian view or lessons learned.
+
+How do I choose an angle?
+Pick a framework to teach a process or a mistake to explain what went wrong. For example, a post on hiring could describe a three-step interview framework or a hiring mistake.
+
+Can I regenerate content angles?
+If your draft offers regeneration, save useful wording first. A new set replaces the old angles and clears your selection. Choose a new angle before continuing.
+
+Why does Content Assistant say the angle was not found?
+The selection must belong to the current draft. Reopen it and select an available angle. Generate angles first if the list is empty.
+
+Why is my saved draft empty?
+Saving a brief can leave the post blank. Use Generate Content to create the text. In a guided draft, choose the required angle and hook first.
+
+What does a good post brief look like?
+Try this Content Assistant brief. "Teach technical founders how to review AI-generated code. Use a professional tone. Share our experience adding unit tests. Ask readers what they check before merging."
+
+What is a hook in Content Assistant?
+A hook is the opening line. Guided drafts can offer four hooks based on curiosity, a contrarian statement, a story and a question after you select an angle.
+
+Why can't I generate a full LinkedIn post?
+In Post Builder, check the required fields and select Generate Content. In a guided draft, select an angle and hook from that draft. If you change the angle, choose a matching hook again.
+
+Why do I see more than four hooks?
+Generating another set can add to saved hooks. Check which opening belongs to the angle you want before generating the post.
+
+What does the generated post include?
+Review the full text in Preview. A structured post can include a hook, a problem, personal experience, an insight, a takeaway and a call to action.
+
+How can I improve a generated post?
+In Writespace, use Edit post on the saved card. If AI improvements are offered, try shortening or expanding the post, changing the tone, improving the hook or revising the call to action.
+
+Can I turn a post into a story or case study?
+Where available, use the story or case study option. Check that the people, events and outcomes reflect your experience. Remove invented details.
+
+Can I add data points?
+Use verified evidence in your brief and check every suggested statistic against its source. Remove unsupported claims before publishing.
+
+Can Content Assistant change the tone or ending?
+Where AI improvements are available, you can request a professional, conversational or technical style, a stronger hook or a different ending. Otherwise, edit the saved text in Writespace.
+
+Is a high promotional risk score bad?
+A higher score on this check means the post sounds less promotional. A low score suggests reducing sales language and adding practical value.
+
+Why are my quality scores missing or outdated?
+If the quality check is available, run it on the generated post. Repeat after editing and check the time of the result. Scores do not verify factual claims.
+
+What does "needs improvement" mean for a post?
+Some dimensions fall below the quality threshold used for your plan. Read the feedback on each weak area, revise the post and run the check again.
+
+How does the Content Assistant quality check work?
+Where available, the quality check rates hook strength, specificity, human voice, credibility, practical value, readability and promotional risk from 0 to 10. The overall score averages the seven ratings.
+
+How do I find saved posts and hooks?
+Open AI Content Studio → Writespace for saved posts. If your version offers a hooks library, use it to review earlier openings and their usage.
+
+What is a content framework?
+A framework is a reusable outline, such as hook, problem, example and takeaway. Where available, name, edit or delete saved outlines.
+
+Should I archive or delete a post?
+If Archive is available, it keeps the record and changes its status. Delete post removes the post from Writespace. Copy any text you need before deleting.
+
+How do I schedule a LinkedIn post in Content Assistant?
+Open AI Content Studio → Planner → Schedule Post. Review the finished text, connected account, future date, time and time zone. Check the scheduled list afterward.
+
+What is a CTA?
+CTA means call to action. It tells readers what to do next. For a discussion post, try "Which step would you change?" Save reusable calls to action where available.
+
+Does "Scheduled" mean the post was published?
+No. Scheduled means a time was saved. Check the publishing status and the intended LinkedIn account before reposting. A cancelled schedule cannot recall a published post.
+
+Can I cancel or change a scheduled post?
+If cancellation is available in Planner, cancel the pending entry and check its status before scheduling a replacement. This helps avoid duplicate posts.
+
+What is a lead magnet in Content Assistant?
+A lead magnet is a useful resource such as a guide or checklist offered to interested prospects. Choose Lead Resource in Content Builder and describe who needs it, the problem and the result you want.
+
+Why can't I schedule a draft?
+Finish the full post first. A brief, angle or hook alone is insufficient. Check the connected LinkedIn account and choose a future time in Planner.
+
+What can I use a lead magnet for?
+For example, offer SaaS founders a checklist for improving reply rates. Choose an email capture goal if you want readers to request it by email.
+
+What does the lead magnet generator produce?
+Review the Lead Resource preview for the generated copy. A full lead magnet package, where available, includes a title, outline, landing page copy, email sequence, LinkedIn promotion and call to action.
+
+Does generating a lead magnet create a live download or send emails?
+The output is draft copy. Prepare the asset, replace placeholder links and names, then arrange publishing and delivery separately.
+
+Where is the checklist generator?
+AI Content Studio → Content Builder → Lead Resource → Resource Type → Strategic Checklist
+
+Why is my lead magnet input rejected?
+Choose a listed Resource Type and provide context and a CTA. If the form also asks for audience, problem, outcome, asset type or goal, select the offered values and give a specific topic.
+
+What if Content Assistant stops during generation?
+Check the saved draft before retrying. Resume from the last completed step. If the same issue repeats, give support the time, step and a redacted error.
+
+Can I improve just the opening?
+Choose the hook improvement or new hook option if available. Compare the whole post afterward to make sure the opening still matches your point.
+
+How do hooks, angles and CTAs fit together?
+For a post about customer onboarding, the angle could be a common setup mistake. A hook might ask "Where do new users get stuck?" A closing CTA could invite readers to share one fix.

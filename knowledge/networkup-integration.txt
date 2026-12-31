@@ -1,0 +1,76 @@
+NetworkUp | Integrations and connected services
+
+What is the Integration page used for?
+Integration connects NetworkUp to supported services so information can move between tools. Choose a service based on the task, review its permissions and check the connection status.
+
+How do I choose an integration for my workflow?
+Use HubSpot to work with CRM contacts, Google Workspace for email labels or availability and Calendly for bookings. Choose the tool that already holds the relevant information.
+
+Where can I connect third-party apps?
+ADMINISTRATION → Integration
+
+What should I check before connecting an external service?
+Confirm the organization, account and permissions you intend to use. Check whether an administrator must approve the connection. Review what information may be transferred.
+
+How do I find available integrations?
+Choose All Integrations or filter by CRM & Sales, Productivity or Scheduling. Check Featured & Available Integrations and the status filters.
+
+Which integrations are listed?
+The catalog shows HubSpot for CRM contacts, Google Workspace for productivity and Calendly for scheduling. Check the live catalog for availability.
+
+Where can I connect HubSpot?
+Integration → CRM & Sales → HubSpot → Connect
+
+How do I connect an available service?
+Find its card, select Connect and follow the provider's authorization prompts. Review the requested access before approving. Return to Active Integrations and refresh to check the result.
+
+What is an example of a HubSpot workflow?
+A sales team can bring CRM contacts into its prospecting workflow or export contacts to HubSpot. Review the direction of transfer and check one record before processing a larger group.
+
+Does connecting HubSpot automatically enable every sync option?
+Check the connector and the HubSpot CRM Sync preference separately. An active connection confirms availability. Check a recent record in HubSpot to verify the intended update.
+
+Where can I connect Google Workspace?
+Integration → Productivity → Google Workspace → Connect
+
+What can I use HubSpot for?
+HubSpot supports importing and exporting CRM contacts. For automatic updates, review HubSpot CRM Sync in Settings → Automation Preferences separately.
+
+What can Google Workspace help with before a sales call?
+Use available meeting and availability information to check timing. Where enabled, Gmail labels can help organize related correspondence. Verify the correct Google account is connected.
+
+What does the Google Workspace integration cover?
+The listing includes meetings and availability, lead enrichment and Gmail label management. Review the requested permissions for the account you choose.
+
+What is an example of using Calendly with NetworkUp?
+When someone books a meeting, the integration can help turn that invitee into a lead. Check whether the person already exists before adding another record manually.
+
+How can I investigate duplicate CRM contacts?
+Compare the records in both tools. Check whether a manual import and a sync handled the same person. Avoid repeating a bulk transfer until the cause is clear.
+
+How do I know whether a tool is connected?
+Check Active Integrations, clear any category or status filters and select Refresh. Seeing a tool in the available catalog alone does not confirm a connection.
+
+Where do I connect Calendly?
+Integration → Scheduling → Calendly → Connect
+
+Why is a Calendly booking missing from my leads?
+Check the booking in Calendly, the connected account and the integration status. Look for an existing contact before adding the invitee again. Report the time of the missing booking if needed.
+
+What does Calendly do in NetworkUp?
+The integration lets you view scheduled meetings and create leads when invitees book. Check the connected account before investigating a missing booking.
+
+What if my integration asks for authorization again?
+Confirm you are using the correct provider and account. Review any access changes with your administrator and reconnect through the official Integration page if authorized.
+
+Why is my integration missing?
+Check All Integrations and the selected status. Confirm the intended service account was authorized. Share the service name and a redacted error with support if the issue persists.
+
+What should I include in an integration request?
+Describe the service, the event you care about, which information should move and the destination. For example, "Create a CRM contact when a meeting is booked." Use fictional sample data.
+
+Where can I suggest a missing connector?
+Integration → Request Integration
+
+Should I use Integration or API & Webhooks?
+Choose Integration for listed connectors. Use API & Webhooks for a custom connection that needs programmatic access or event notifications.

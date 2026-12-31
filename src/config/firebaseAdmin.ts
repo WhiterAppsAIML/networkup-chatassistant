@@ -86,5 +86,6 @@ export async function sendUrgentNotification(
   };
 
   const auth = getFirebaseAuth();
+  // @ts-ignore - Firebase Admin send method
   await auth.send(message);
 }

@@ -235,6 +235,7 @@ export async function escalateConversation(
 ): Promise<ConversationResponse | null> {
   const conversation = await prisma.conversation.findFirst({
     where: { id: conversationId, userId },
+    include: { user: true },
   });
 
   if (!conversation) return null;

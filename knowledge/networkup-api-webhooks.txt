@@ -1,0 +1,82 @@
+NetworkUp | API keys, webhooks and developer tools
+
+What are API & Webhooks used for?
+They connect custom tools to NetworkUp. An application can request supported information through the API. A webhook can notify a receiving service when a subscribed event occurs.
+
+Do I need custom development to connect a listed service?
+Check Integration first. A listed connector may already cover the workflow. Use Developer Docs if you need custom behavior that the connector does not offer.
+
+Where are the developer tools?
+ADMINISTRATION → API & Webhooks
+
+Can you explain APIs and webhooks without technical jargon?
+Imagine checking a delivery status yourself versus receiving a notification when it changes. The first resembles an API request. The second resembles a webhook. Available events depend on the service.
+
+Where can I find the API reference?
+API & Webhooks → Developer Docs
+
+Is there another way to open REST API guidance?
+Open Developer Resources on the API & Webhooks page and choose API Documentation. Use the current documentation for request formats and permissions.
+
+What does an API key do?
+A key identifies an authorized application and allows requests within its permissions. Treat it as a secret. A key name or prefix can help identify it without sharing the full value.
+
+How should I choose API key permissions?
+List the tasks the application must perform and grant only the corresponding permissions. For a reporting tool, start with read access if the required operations support it.
+
+When should I use an API key?
+Use a key for an authorized application that needs API access. Choose only the permissions required. Store the secret securely and keep it out of chat and screenshots.
+
+Where can I create an API key?
+API & Webhooks → Generate API Key
+
+What is the difference between Created and Last Used for a key?
+Created identifies when the key was issued. Last Used indicates recorded use. A recently created key may have no use yet. Check activity before deciding it is unnecessary.
+
+What should I do if an API key was shared accidentally?
+Notify your administrator promptly. Have the exposed key revoked or replaced through approved controls, update authorized applications and review recent activity. Never paste the key into support chat.
+
+How do I identify an API key without exposing it?
+Compare its name and prefix, creation date, last use, permissions and status in the API Keys table. Check Actions for available controls.
+
+What is a webhook event subscription?
+It identifies which supported changes should generate notifications for an endpoint. For example, a reporting service may only need one category of update. Check the available events before choosing.
+
+What is a webhook endpoint?
+A webhook endpoint is a receiving URL for selected event notifications. API keys serve a different purpose by authenticating application requests.
+
+Where can I review my existing keys?
+API & Webhooks → API Keys → Filter API Keys
+
+What is the difference between an endpoint and a delivery?
+An endpoint is the saved destination. A delivery is an attempt to send an event there. A configured endpoint can exist without any deliveries if no matching event has occurred.
+
+Where do I add a webhook?
+API & Webhooks → Webhook Endpoints → Add Endpoint
+
+What should I prepare for a webhook?
+Identify the receiving service, its approved endpoint URL and the events it needs. Review the developer documentation and confirm the destination before enabling delivery.
+
+Why might an authorized application stop working?
+Check key status, permissions, recent usage and activity. Review the current Developer Docs with your integration owner. Share only redacted errors and timestamps with support.
+
+How can I tell whether a webhook reached the right system?
+Compare the endpoint name, selected event and delivery time with the receiver's records. A successful delivery alone does not prove the receiving application completed its own processing.
+
+Where can I see webhook failures?
+API & Webhooks → Webhook Endpoints → Delivery Logs
+
+How can I check a webhook configuration?
+In Webhook Endpoints, check the name, endpoint URL, events, status and Last Delivery. Use the row's Actions for available management options.
+
+What should I include when reporting a failed integration event?
+Provide the endpoint name, event category, approximate time, time zone and redacted delivery result. Remove secrets, customer data and any confidential URL parameters.
+
+Why did my webhook receive no events?
+Check the endpoint status and selected events. Confirm that a matching event occurred, then compare Last Delivery with Delivery Logs and the receiving service's records.
+
+Does a high success rate prove that an event arrived?
+Check Webhook Deliveries and the failure count alongside Success Rate. If there were no deliveries, the percentage alone cannot confirm a successful event.
+
+Where can I see recent API activity?
+API & Webhooks → Recent Activity → View Full Activity

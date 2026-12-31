@@ -1,0 +1,82 @@
+NetworkUp | Dashboard and navigation
+
+What is the NetworkUp Dashboard used for?
+The Dashboard gives you a starting point for the day. Check outreach volume, see whether people are responding and identify active campaigns that need attention.
+
+Where is the NetworkUp dashboard?
+HOME → Dashboard
+
+How do I get back to my overview?
+Choose Dashboard at the top of the left sidebar. It shows outreach totals, weekly performance, recent events and active campaigns.
+
+How should I review my outreach each morning?
+Read Recent Activity for new events. Compare weekly performance with the active campaign rows. Open ConvoBox to read replies and Campaigns to investigate a specific sequence.
+
+What is a connection acceptance rate?
+It describes how often people accept invitations. For example, 12 acceptances from 40 invitations in the same group give a 30% acceptance rate.
+
+What is a reply rate?
+It describes responses relative to outreach. If 5 of 50 people contacted replied, that group's reply rate is 10%. Use the reporting period and counting rules shown in your workspace.
+
+What do the Dashboard numbers mean?
+Connections Sent counts invitations and Messages Sent counts messages. Acceptance Rate and Reply Rate describe responses to outreach. Total Leads is a count of leads.
+
+Where do I see how my outreach is performing?
+Dashboard → Weekly Performance Overview
+
+Why can invitations be accepted without any replies?
+Accepting a connection and answering a message are different actions. Check whether the message step has run and whether enough time has passed for a response.
+
+Where can I see recent events?
+Dashboard → Recent Activity
+
+How can I tell whether a campaign is reaching the right people?
+Compare acceptance and replies for similar audiences. Then read a sample of replies in ConvoBox. A polite refusal still counts as a response but may indicate a poor fit.
+
+How should I interpret campaign progress?
+Progress describes work completed in a campaign. Use replies and clicks to judge engagement. A campaign can be nearly finished even when few people have responded.
+
+What does the active campaign table show?
+Read the campaign name, status, progress, leads sent, replies and CTR. CTR means click-through rate. Check which campaign you are reading before comparing results.
+
+What does a high CTR with few replies suggest?
+People may be opening the link without starting a conversation. Check whether your message asks them to click, reply or book, then assess that particular outcome.
+
+Why is an existing campaign missing from Dashboard?
+The table covers active campaigns. Open Campaigns under AUTOMATION, clear the status filter and search by name to check other states.
+
+Why are weekly performance and activity empty?
+Check whether a campaign is running and has recorded activity. An empty chart by itself does not establish that a campaign failed.
+
+Where do I see active campaigns?
+Dashboard → Active Campaigns
+
+Where are the Dashboard shortcuts?
+Below Active Campaigns, choose New Campaign to begin outreach, Import CSV for a lead file or Find New Leads for prospecting.
+
+How can I compare two campaigns fairly?
+Use comparable dates, audience sizes and objectives. A smaller campaign may receive fewer replies but have a higher response rate. Check the type of replies as well.
+
+Why does Total Leads differ from Leads Sent?
+Your lead pool can include people outside the active campaign or waiting for outreach. Compare the campaign's audience and progress before treating a difference as missing data.
+
+Where can I search across NetworkUp?
+Use the search bar at the top for leads, campaigns or accounts. For a particular campaign list, use Search campaigns on its own page.
+
+When should I use Weekly Performance Overview instead of Recent Activity?
+Use the overview to spot trends across the week. Use Recent Activity to investigate a particular event, such as a recent change in outreach activity.
+
+What is in the HOME menu?
+Dashboard gives an overview, ConvoBox shows conversations, Lead Extractor collects leads and Discover searches the contact database.
+
+Which Dashboard shortcut fits my starting point?
+Choose Import CSV if you already have a list, Find New Leads if you need prospects, or New Campaign if you are ready to organize outreach.
+
+What is in the AUTOMATION menu?
+Campaigns manages outreach sequences. AI Content Studio creates and plans posts. Engagement Automation follows up on LinkedIn post comments.
+
+Where are administration tools?
+In the left sidebar under ADMINISTRATION, choose Integration, Billing, API & Webhooks or Settings.
+
+Where do I sign out?
+Use Logout near your profile at the bottom of the sidebar.

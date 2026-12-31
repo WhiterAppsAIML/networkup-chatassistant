@@ -1,0 +1,91 @@
+NetworkUp | Billing, subscriptions and payments
+
+What does Billing help me manage?
+Billing brings together subscription status, available usage, billing contact details, optional add-ons and payment records. Start with Current Plan when investigating access.
+
+Where do I manage my subscription?
+ADMINISTRATION → Billing
+
+Where can I see what my plan includes?
+Billing → Current Plan → What's Included
+
+How do a plan, a top-up and an add-on differ?
+A subscription defines plan benefits. A top-up adds usage balance. An add-on extends a specific capability. Review the checkout description to see whether an item renews.
+
+What should I compare when choosing a plan?
+List the features, account capacity and usage your team needs. Compare those requirements with What's Included, the billing period and the renewal terms shown before checkout.
+
+What does No Active Plan mean?
+Check Current Plan and renewal information. If there is no active subscription, review Choose a Plan. A separate workspace or top-up balance may still appear.
+
+Can a workspace have a balance without an active plan?
+Yes. Billing can show workspace, top-up or bonus balances separately. Check the balance source and subscription status before assuming a plan feature is available.
+
+Where can I review subscription options?
+Billing → Choose a Plan
+
+Why can I see a balance but still be unable to use a feature?
+Check the spendable balance, feature eligibility and any applicable usage limit. A remaining balance alone does not confirm access to every feature.
+
+How do I subscribe?
+Review the selected plan, amount and renewal terms. Subscribe via Razorpay opens the payment flow. Only confirm payment when you intend to purchase.
+
+What is the difference between a reset date and a renewal date?
+A reset date concerns a usage allowance. A renewal date concerns the subscription and its next charge. Check each separately when planning future usage.
+
+Where do I check my credit balance?
+Billing → Credits
+
+Where do I see my usage and reset date?
+Billing → Check Usage and Limits
+
+How do I decide whether I need an add-on?
+Identify the constraint first. Review LinkedIn Expansion for additional account capacity or Additional AI Credits for more AI usage. Compare the recurring terms with changing plans.
+
+What is a billing email used for?
+It identifies the contact address on the billing profile. Use an address monitored by the person responsible for payment records. Verify the saved address after editing.
+
+How do I interpret my available balance?
+Review the balance source, used and total amounts and Next reset. Check the current plan and any top-ups before estimating how much is available.
+
+What happens after I choose a payment method?
+Review the checkout amount and plan details before approving payment through Razorpay. Return to Billing afterward to check the recorded transaction and updated plan or balance.
+
+How does a billing statement differ from payment history?
+A statement is a downloadable billing record. Recent Credit & Payment History helps you inspect individual payments or top-ups. Compare the relevant dates when reconciling the two.
+
+Where do I buy a credit pack?
+Billing → Buy Credits
+
+Where can I manage plan extras?
+Billing → Plan Add-ons → Manage Add-ons
+
+How should I handle an unexpected or duplicate charge?
+Compare the payment references, dates and amounts with recent history. Contact billing support with redacted evidence. Avoid paying again until the existing transaction is understood.
+
+Which add-ons are shown in Billing?
+Plan Add-ons lists Additional AI Credits and LinkedIn Expansion. Check the current terms, eligibility and renewal amount before confirming any change.
+
+Can Copilot cancel my plan or issue a refund?
+A chat explanation does not confirm a cancellation or refund. Review your available billing controls and contact support for account-specific terms. Keep any confirmation you receive.
+
+Where can I edit my billing email?
+Billing → Billing Profile → Edit
+
+Where do I see the next invoice or renewal?
+Billing → Renewal & Payment Gateway → Next Invoice
+
+Why is there no upcoming renewal date?
+Check Current Plan and the renewal status. No Active Renewal means no renewal is currently shown. Review payment history if you expected an active subscription.
+
+Where can I download a billing statement?
+Billing → Download Statement
+
+Where can I check past top-ups and payments?
+Billing → Recent Credit & Payment History
+
+Which payment methods are shown?
+Billing lists UPI, cards, netbanking and wallets. Check Razorpay Checkout for methods available to your transaction. Never send payment credentials in chat.
+
+What if a payment was debited but my plan did not update?
+Check Recent Credit & Payment History and Current Plan before retrying. Contact support with the payment reference, time and redacted receipt if the status remains unclear.

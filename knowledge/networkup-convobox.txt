@@ -1,0 +1,70 @@
+NetworkUp | ConvoBox and follow-ups
+
+What is ConvoBox used for?
+ConvoBox is the LinkedIn conversation inbox in NetworkUp. It brings a prospect's messages, available lead insights and follow-up information together so you can decide what to do next.
+
+Where is the LinkedIn inbox?
+HOME → ConvoBox
+
+What should I look at when I open a conversation?
+Read the latest message and the earlier promise or question it refers to. Check AI Lead Intel and Next Scheduled Event before preparing a reply.
+
+How do I read my messages in NetworkUp?
+Open ConvoBox and choose a conversation to view its messages. Verify the person and thread before replying.
+
+What is AI Lead Intel?
+AI Lead Intel presents available profile signals and outreach suggestions for the selected person. Use the signals to guide your next question and check them against what the prospect actually wrote.
+
+Why does ConvoBox show no LinkedIn conversations?
+A lead needs a LinkedIn recipient ID for a conversation to appear. Check the lead in Lead Extractor and use Refresh in ConvoBox. A saved name alone may be insufficient.
+
+Can a positive reply still need clarification?
+Yes. "Sounds interesting" does not specify a need or a meeting time. A useful reply might ask which part of the offer the person would like to explore.
+
+What does high intent mean in a conversation?
+High intent suggests a prospect may be closer to taking action. A request for a demo or a question about implementation is worth reviewing promptly. Confirm the need with the prospect.
+
+Where can I refresh the inbox?
+ConvoBox → Refresh
+
+Where is AI Lead Intel?
+ConvoBox → Select a conversation → AI Lead Intel
+
+What is a follow-up in ConvoBox?
+A follow-up is a planned next touchpoint for the selected conversation. Use it when a prospect asks you to reconnect later. Check the saved event before assuming a message will be sent.
+
+Why is the intent indicator blank?
+Select a conversation first. AI Lead Intel uses the selected prospect's signals to provide context and outreach recommendations. Missing signals do not mean the prospect declined.
+
+How do I handle a prospect who says "contact me next month"?
+Open their thread, check for an existing event and use Schedule Follow-up. Review the proposed date and time. Confirm the event appears for the correct person.
+
+How can I prioritize warm replies?
+In ConvoBox, use High Intent when the filter is available. Read the actual conversation before deciding how to follow up.
+
+How can I avoid contacting a prospect twice?
+Review the latest thread, Next Scheduled Event and any active campaign involving the person. Coordinate with the sender before adding another follow-up.
+
+What if the AI suggestion conflicts with the prospect's request?
+Follow the prospect's explicit request. If they ask for no more messages, stop outreach and review active automations and the Excluded Leads list.
+
+How do I check for an existing follow-up?
+Look under Next Scheduled Event for the selected prospect. Check the event before scheduling another one to avoid duplicates.
+
+Can a person be in Discover without a ConvoBox thread?
+Yes. A database entry is a contact record. The inbox needs a LinkedIn recipient identity. A search result or exported row alone does not establish a conversation.
+
+Why can't I see a scheduled event in the inbox?
+Select the intended conversation and check Next Scheduled Event. A campaign schedule controls activity windows and may not create an individual follow-up event.
+
+What should I check when a thread appears out of date?
+Refresh ConvoBox, verify the selected prospect and check the LinkedIn connection under Settings. Avoid resending a message until you have checked the conversation.
+
+Where do I schedule a follow-up with one prospect?
+ConvoBox → Select a conversation → Schedule Follow-up
+
+Which tool should I use for an existing conversation?
+Use ConvoBox to read the thread. Write Outreach in AI Workspace prepares a separate draft for a prospect. Review the recipient before sending anything.
+
+What information should I report for a missing conversation?
+Give support the approximate time, the affected screen and whether other threads appear. Redact names and message contents. Keep private correspondence and session data out of the report.

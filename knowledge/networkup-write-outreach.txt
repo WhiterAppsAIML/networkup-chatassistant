@@ -1,0 +1,136 @@
+NetworkUp | AI Workspace and Write Outreach
+
+Where do I find Write Outreach? Give the menu path only.
+AI Workspace → Quick Actions → Write Outreach
+
+Where is the AI Outreach Writer in NetworkUp?
+Under AI COPILOT in the left sidebar, open AI Workspace. Scroll past the analytics to Quick Actions and choose Write Outreach, labelled "Generate personalized copy".
+
+Where do I click to generate an email and LinkedIn message?
+AI Workspace → Quick Actions → Write Outreach → Generate Copies
+
+Where can I enter a prospect's details?
+Open Write Outreach. On the left, the Target Lead form has Lead Name, Company, Role / Title, Key Value Prop and Tone.
+
+Where are the outreach drafts displayed?
+In Write Outreach, look to the right of Target Lead under AI Copy Variations. Compare the Email subject and body with the LinkedIn message.
+
+How do I select the LinkedIn version?
+In Write Outreach, choose Select This Version on the LinkedIn card. Check for Selected. The Recommended badge indicates a suggestion.
+
+Where do I find Adjust Tone?
+Write Outreach → AI Copy Variations → Adjust Tone
+
+Where is the outreach history button?
+Choose History in the top bar of Write Outreach to open Outreach Generation History.
+
+How do I restore a saved outreach session?
+Open Write Outreach → History. Find the entry for the lead and choose Restore Variations to bring the drafts back. Use Copy on the entry if you just need the wording.
+
+Where can I copy only my chosen outreach draft?
+In Write Outreach, check which card says Selected and click Copy selected in the top bar. Copy all gives you both drafts.
+
+Is there a direct link to Write Outreach?
+Sign in and open https://app.networkup.io/#/ai-workspace/write-outreach
+
+Where is Export for Write Outreach?
+Look in the top bar of Write Outreach alongside History, Copy selected and Copy all.
+
+Why can't I find Write Outreach inside Writespace?
+Writespace is for saved posts. Open AI Workspace in the left sidebar, then choose Write Outreach under Quick Actions to write to an individual lead.
+
+What is Write Outreach?
+NetworkUp's AI Outreach Writer creates two personalized drafts for one prospect, an email and a LinkedIn message. You can compare, revise and export them.
+
+What is a value proposition?
+Explain who you help, what problem you solve and what the recipient gains. "We help sales teams track unanswered proposals" is more useful than "We offer a powerful solution."
+
+When should I use Write Outreach instead of Content Assistant?
+Use Write Outreach to address a specific lead. Use Content Assistant to develop a post for a broader audience.
+
+What is an example of a good Write Outreach brief?
+Try "Rahul, Sales Manager at TechNova. We help sales teams organize follow-ups so fewer proposals go unanswered. Use a professional, direct tone." Replace the example with verified details.
+
+How do I generate outreach for a lead?
+Complete Target Lead on the left, set Tone and choose Generate Copies. Compare Email and LinkedIn in AI Copy Variations on the right.
+
+Which outreach tone should I choose?
+Try Professional & Direct for an introduction, Friendly & Casual for a warmer note or Value-Focused to highlight a benefit. Use Urgent & Compelling only for a real deadline.
+
+Can I write to more than one lead at once?
+Each Write Outreach request describes one person. Prepare separate drafts for other leads. Use Campaigns to plan a sequence for a group.
+
+What does the LinkedIn draft include?
+Write Outreach creates a separate message and a short description. The LinkedIn text has no email subject line. Check its length against the specific LinkedIn field you intend to use.
+
+Which tones does Write Outreach support?
+The Tone menu in Target Lead lists Professional & Direct, Friendly & Casual, Short & Punchy, Value-Focused and Urgent & Compelling.
+
+How does Write Outreach recommend a channel?
+The Recommended badge suggests a channel for the generated copy. Consider the lead's preferences and your relationship before deciding. A recommendation cannot predict a reply.
+
+What does the email draft include?
+Write Outreach provides a subject line, email body and a short description of the approach. Review the greeting, offer, next step and signature.
+
+Will changing my email tone change the LinkedIn message too?
+No. Write Outreach saves revisions separately for each channel. Choose LinkedIn and adjust its tone separately if you want both drafts to match.
+
+What is the difference between Refine and Adjust Tone?
+Adjust Tone at the bottom of a draft card changes its style. Where available, Refine takes a specific edit request, such as rewriting the opening.
+
+Why did the tone change again after refinement?
+A refinement can use the original session tone. Mention the style you want in the instruction, or apply the preferred tone again as the last step.
+
+Can I override the recommended channel?
+Yes. Click Select This Version on the Email or LinkedIn card you prefer. Confirm the card says Selected before copying or exporting.
+
+Can I change the call to action in Write Outreach?
+If refinement is offered, try "Replace the demo request with a question about follow-ups." You can also use Copy selected and edit the closing in your email or LinkedIn draft.
+
+How do I shorten an outreach message?
+Try Short & Punchy in the Tone menu. If refinement is available, ask for three sentences, one benefit and one question. Review the result before sending.
+
+Can I recover an earlier version?
+Restore Variations reopens a saved session. It may show only the latest copy for each channel. Keep a separate copy before revising if you need an exact earlier version.
+
+How do I make a generic outreach message more specific?
+Replace a broad claim with a verified problem relevant to the lead's role. Ask for one concrete benefit and one realistic next step.
+
+How do I export a single outreach message?
+Choose Select This Version on the card you want, then Export in the top bar. Check the downloaded text. For email, check both subject and body. For LinkedIn, check the message.
+
+Where can I find previous outreach drafts?
+In Write Outreach, select History in the top bar. Find the session by lead, company and date. Choose Restore Variations to revisit the saved drafts.
+
+Can I export both outreach drafts?
+Choose both channels if Export offers that option. If the file contains only one version, use Copy all in the top bar and paste the two drafts into a text file.
+
+Does Write Outreach send the message automatically?
+Generating, selecting or exporting a draft does not send it. Review the final text and use the appropriate email or LinkedIn workflow to deliver it.
+
+Can Write Outreach create WhatsApp or SMS messages?
+The available channel choices are Email and LinkedIn. Other channels are unsupported. To compare email and LinkedIn, generate both drafts from the same brief.
+
+Why does Write Outreach say a field is required?
+Complete Lead Name, Company, Role / Title and Key Value Prop. Put the prospect's job title, such as Sales Manager, in Role / Title.
+
+Why does Write Outreach reject my selected tone or refinement instruction?
+Pick a listed Tone. If refinement is available, enter a specific request there. If a listed tone fails, report the label and error to support.
+
+Why can't I find my saved outreach?
+Confirm that you are using the same account and open the correct history entry. Search by the original lead and company details. If the entry is missing, contact support with the approximate creation time.
+
+What should I do if generation fails?
+Check history before repeating the request. If no draft was saved, retry after a short wait. Report repeated errors with the time and a redacted message.
+
+What should I check before sending AI-written outreach?
+Verify the recipient, company, claims, dates, links and sender name. Replace placeholders such as [Your Name]. Remove invented results or references to conversations that never happened.
+
+Does Write Outreach guarantee a reply?
+No. Use the drafts as a starting point. Match the offer to the prospect's role, keep the request clear and respect a decision not to continue.
+
+What is an example of refining an outreach email?
+If you can enter a refinement request, select Email and try "Shorten the subject, remove jargon and ask whether a ten-minute call next week would help."
+
+Can I use my own signature?
+Yes. Review the exported email and add your verified name, title and contact information before sending.

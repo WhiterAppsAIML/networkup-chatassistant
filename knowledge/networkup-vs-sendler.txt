@@ -1,0 +1,52 @@
+NetworkUp and Sendler | Product comparison
+
+How do NetworkUp and Sendler help me find leads?
+NetworkUp offers Discover filters and LinkedIn Lead Extractor. Sendler lists Lead Finder and enrichment.
+
+How do the tools prioritize leads?
+NetworkUp shows intent signals in Discover and insights in ConvoBox. Sendler describes automatic scoring against an ideal customer profile.
+
+Where can I check NetworkUp leads?
+Open Discover for profiles or ConvoBox for replies.
+
+How do campaigns differ?
+NetworkUp lets you choose a sender, sequence and schedule. Sendler describes rotating senders across one campaign. Check rotation availability for your plan.
+
+How can I manage replies?
+NetworkUp ConvoBox combines messages, prospect insights and follow-ups. Sendler lists a unified inbox and voice notes. Check access for each operator.
+
+Can both tools follow up on comments?
+Yes. NetworkUp Engagement Automation uses target words and a reply flow. Sendler describes messaging connections and inviting others to connect first.
+
+Can both platforms create posts?
+Yes. NetworkUp offers Content Builder, Writespace and Planner. Sendler describes saved brand voice, AI drafting and scheduling.
+
+Where do I find saved NetworkUp posts?
+Open AI Content Studio and select Writespace.
+
+How do integrations compare?
+NetworkUp lists HubSpot, Google Workspace and Calendly in Integration. Sendler lists API access and webhooks on Growth. Confirm availability for your plan.
+
+How do I check performance?
+NetworkUp offers Dashboard and Account Health in AI Workspace. Sendler advertises account safety tools. Check the available metrics before comparing results.
+
+Which platform fits my team?
+Compare LinkedIn profiles, team logins and client workspaces separately. Confirm the NetworkUp Enterprise profile limit with support before purchasing. See https://networkup.io/pricing and https://www.sendler.ai/pricing.
+
+What is the equivalent of Sendler Unibox in NetworkUp?
+ConvoBox is the NetworkUp inbox. Select a thread for lead insights and follow-ups.
+
+Where is Sendler Studio's equivalent?
+Open AI Content Studio in NetworkUp. Use Content Builder for new posts or lead resources, Writespace for saved posts and Planner for scheduling.
+
+How do I find Sendler's inbound workflow in NetworkUp?
+Choose Engagement Automation for post comment triggers, replies and analytics.
+
+Where can I exclude prospects?
+NetworkUp uses Settings → Automation Preferences → Blacklist Management. Sendler shows Global Blocklist under Settings.
+
+How do I compare the integration catalogs?
+NetworkUp showed HubSpot, Google Workspace and Calendly. Sendler showed HubSpot and Slack. Check the connector and permissions in your own plan.
+
+Where can I compare subscription options?
+Use Billing → Choose a Plan in NetworkUp. In Sendler open Settings → Plan & Billing.

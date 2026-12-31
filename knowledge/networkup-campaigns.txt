@@ -1,0 +1,100 @@
+NetworkUp | Campaigns and outreach sequences
+
+What is an outreach campaign in NetworkUp?
+A campaign organizes a group of leads, a LinkedIn sender, an outreach sequence and a schedule. It helps you coordinate repeated outreach and review how prospects respond.
+
+Where do I find outreach campaigns?
+AUTOMATION → Campaigns
+
+How do I start a new campaign?
+Choose + Create new Campaign in Campaigns. Enter a recognizable campaign name and choose Continue. Dashboard also has a New Campaign shortcut.
+
+What is a campaign sequence?
+A sequence describes the order of outreach actions. For example, plan an introduction and a later follow-up. Review the available steps and conditions in your builder before launching.
+
+What are the campaign builder sections?
+Leads → LinkedIn Accounts → Sequences → Schedule
+
+How would I set up outreach for webinar attendees?
+Prepare an approved attendee list with LinkedIn URLs, select the sender, personalize the sequence around the webinar and set working hours. Check a sample lead and the message before launch.
+
+What is the difference between Leads and LinkedIn Accounts?
+Leads are the people you intend to contact. LinkedIn Accounts are the profiles that carry out the outreach. Check both lists to avoid contacting the wrong audience from the wrong profile.
+
+Can I run a campaign using only email addresses in my CSV?
+The campaign CSV uploader requires the LinkedIn URL column. Email is optional. Obtain the appropriate profile links before using this upload workflow.
+
+Which CSV headers does NetworkUp expect?
+Use LinkedIn URL as the required column header. Optional headers are First Name, Last Name, Email and Website. Put each prospect on a separate row.
+
+Where can I upload a CSV of leads?
+Dashboard → Import CSV → Leads → Choose File
+
+What is the difference between a campaign schedule and a sequence?
+The sequence defines the actions and their order. Schedule defines the days and hours when campaign activities can run. Review both when a follow-up appears late.
+
+How should I prepare my campaign list?
+Verify profile links, remove duplicate rows and exclude people who opted out. Check names used for personalization and ensure the sender has a valid reason to contact the audience.
+
+Why won't my campaign CSV import?
+Check that the file is a CSV, the header reads LinkedIn URL and the column contains profile links. Use Choose File or drag the CSV into Upload your leads.
+
+Where do I choose the campaign sender?
+Create Campaign → LinkedIn Accounts → Accounts to use
+
+Can I use the same template for different audiences?
+Start from the template, then revise the audience reference, offer and closing question. Remove promises and examples that apply only to the original group.
+
+Where are the campaign activity limits?
+Create Campaign → LinkedIn Accounts → Activity Limits
+
+Can I prepare a campaign without a connected LinkedIn account?
+You can continue configuring a draft. Use Connect in Settings and confirm the intended sender is available before launching outreach.
+
+Why are fewer messages sent than the number of uploaded leads?
+Some prospects may be waiting for a sequence step, account connection or scheduled window. Check activity limits and the selected audience before increasing volume.
+
+Which daily activities can I adjust in a campaign?
+The LinkedIn Accounts step shows connection requests, messages and post likes per day. Review the displayed guidance before saving. Limits cannot guarantee account safety.
+
+What if many people connect but few respond?
+Review the message sent after connection. Try a specific question tied to the prospect's role and check whether the follow-up has had time to run. Compare results for similar audiences.
+
+How do I choose working hours for prospects in another country?
+Choose the time zone for the target schedule, then set local start and end times and working days. Verify a sample time in the recipient's region, especially around daylight saving changes.
+
+How do I build a custom sequence?
+Create Campaign → Sequences → Start from Scratch
+
+How can I tell whether outreach actually started?
+Return to Campaigns, refresh and check status and sent counts. Opening the builder or preparing a draft alone does not confirm that invitations or messages were delivered.
+
+Where can I find saved or ready-made sequence templates?
+Create Campaign → Sequences → Create from Templates
+
+Where can I change campaign working hours?
+Create Campaign → Schedule → Active Hours
+
+Should I use a template or a custom sequence?
+Choose Create from Templates to personalize an existing workflow. Choose Start from Scratch to define your own steps. Review the wording and timing before launch.
+
+How do I set campaign days and time zone?
+In Schedule, set Start Time and End Time, choose the Time Zone for the intended audience and select Working Days. Check weekends and local time before launching.
+
+Why hasn't a campaign schedule change taken effect?
+The Schedule screen advises that updates may take 24–48 hours. Check time zone, working days, active hours and account status before making another change.
+
+What should I check before launching outreach?
+Verify the audience, sender account, activity limits, sequence wording, time zone and working days. Use Save & Launch only when ready for the campaign to run.
+
+Where can I find an existing outreach campaign?
+In Campaigns, use Search campaigns and Campaign status. Select Refresh and check Previous or Next if needed.
+
+How do I read campaign results?
+The Campaigns table shows creation date, connections sent and accepted, messages sent and replies received. Check the Actions column for controls available to that campaign.
+
+Where is the campaign launch button?
+Create Campaign → Schedule → Save & Launch
+
+Why is my campaign idle?
+Check campaign status, sender connection, remaining eligible leads and the scheduled window. Open AI Workspace → Quick Actions → Account Health for further diagnostics.

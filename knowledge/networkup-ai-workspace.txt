@@ -1,0 +1,79 @@
+NetworkUp | AI Workspace and Account Health
+
+What is AI Workspace for?
+AI Workspace combines sales activity, campaign status, prospect signals and writing tools. Use it to decide which conversations need attention and whether a sender needs troubleshooting.
+
+When should I use AI Workspace instead of Dashboard?
+Dashboard summarizes general outreach and recent activity. AI Workspace adds a daily brief, signals, date-range comparisons and shortcuts for writing, help and account diagnostics.
+
+Where is AI Workspace?
+AI COPILOT → AI Workspace
+
+How can I use the workspace to plan my day?
+Review Impact, open the full brief and check New Replies and Meetings Booked. Read important conversations in ConvoBox and investigate any account warning before planning further outreach.
+
+Where can I see my AI sales briefing?
+AI Workspace → View Full Brief
+
+What does AI Workspace show?
+Use the workspace to review campaign health, recent impact, rolling analytics and quick actions. For saved LinkedIn posts, use AI Content Studio instead.
+
+What is a buying signal?
+A buying signal is a clue that someone may be exploring a solution. A prospect asking how long setup takes is one example. Verify their interest before assuming a sale is likely.
+
+What does the Impact section summarize?
+Check the date shown in AI Workspace. Impact summarizes replies, meetings and buying signals for the displayed day.
+
+What is the difference between pipeline leads and new leads?
+Pipeline leads describe the prospects you are tracking. New leads reflect additions during a reporting period. Compare the date and scope of each card before reconciling counts.
+
+Where can I compare sales activity over time?
+Open AI Workspace and use 7D, 30D or 90D in the analytics section. Check the selected range before comparing new leads, replies or meetings booked.
+
+Why might the daily brief and analytics cards show different numbers?
+Impact displays a particular date. Rolling analytics covers the selected period. Compare equivalent dates and metrics before treating the difference as an error.
+
+Where do I see pipeline leads and high-intent accounts?
+Open AI Workspace and review the workspace status and analytics cards. High intent is a prioritization signal, not a confirmed meeting.
+
+How do I interpret the health score?
+Read it alongside Risk Level, Daily Activity and the findings. A score without a linked account or active campaign provides limited evidence about sending health.
+
+What does Standby or Idle mean in AI Workspace?
+Check Active Campaigns and Open Campaigns. With no running outreach, there may be no sending activity to assess. Review the sender separately in Account Health.
+
+Does a healthy account guarantee that outreach will succeed?
+No. Account Health helps identify connection and sending issues. Audience fit, timing, message quality and the prospect's decision also affect replies.
+
+Where do I check LinkedIn account health?
+AI Workspace → Quick Actions → Account Health
+
+How do I distinguish no activity from a broken connection?
+Check whether the profile is linked, a campaign is active and the schedule allows activity. An idle campaign outside working hours can explain low activity even with a valid connection.
+
+What should I do if Account Health shows a warning?
+Read the specific finding and check account status and activity. Address the underlying issue before resuming outreach. Use Analyze Again to review the result.
+
+Which Quick Action helps me write a prospect message?
+Write Outreach creates email and LinkedIn drafts from lead details. AI Help Desk answers workflow questions. Account Health checks the sender connection and activity.
+
+Where are Quick Actions?
+In AI Workspace, scroll below the analytics cards. Quick Actions includes Write Outreach, AI Help Desk and Account Health.
+
+How do I investigate a fall in meetings booked?
+Compare the same period for new leads, replies and meetings. If replies stayed steady, review recent conversations for unanswered scheduling questions or objections.
+
+What does Account Health check?
+Review Overall Health Score, Daily Activity, Reply Rate and Risk Level. Read Account Health Findings for context, especially if there is no activity.
+
+Why does Account Health show Not Linked or a zero score?
+Check the connection status first. If no LinkedIn profile is linked, use Connect Account or open Settings → Account. A missing connection alone does not prove a restriction.
+
+Where do I see LinkedIn activity over time?
+Open Account Health → Activity Timeline. Choose 7D, 30D or 90D. If there are no running campaigns, daily sending volume may be unassessed.
+
+What is the difference between Campaign Health and Account Health?
+Campaign Health summarizes outreach activity. Account Health focuses on the LinkedIn session, sending activity and risk indicators for the account.
+
+How do I refresh the account health assessment?
+AI Workspace → Quick Actions → Account Health → Analyze Again

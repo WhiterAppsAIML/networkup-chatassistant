@@ -1,0 +1,79 @@
+NetworkUp | Global automation controls and exclusions
+
+What are Automation Preferences used for?
+These settings let you manage general invitation limits, message timing, reply drafting, integration sync, activity tracking and exclusions across your automation workflows.
+
+Where are the global automation settings?
+Settings → Automation Preferences
+
+Where do I set a daily connection request limit?
+Settings → Automation Preferences → Automation Behavior → Daily Invite Limit
+
+What does Daily Invite Limit control?
+It caps connection requests for a day. It does not promise that many invitations will be sent. Eligible leads, sender status and campaign hours also affect activity.
+
+How do I change the wait between messages?
+Open Automation Behavior and choose Messaging Delay. Review the available interval and select Save Preferences. Campaign active hours are managed separately in Schedule.
+
+How do global preferences differ from campaign settings?
+Global preferences define general behavior. Campaign settings describe a particular sender, sequence and schedule. Review both when diagnosing timing or volume. Do not assume one overrides the other.
+
+Where do I enable suggested replies to positive messages?
+Settings → Automation Preferences → Smart-Reply Triggers
+
+How does Messaging Delay affect a sequence?
+It spaces successive messages. If several messages are due, they may go out at different times. Check the active schedule as well as the delay before treating the wait as an error.
+
+Does Smart-Reply send my reply automatically?
+The setting describes drafting responses to positive replies. Check the conversation and delivery status before assuming a message was sent.
+
+What is an example of a Smart-Reply Trigger?
+If a prospect replies positively and asks for more details, the feature can draft a response. Review the suggested wording, accuracy and next step before using it.
+
+What can activity tracking tell me?
+Logged views, likes and comments provide context for outreach. A profile view alone does not confirm buying interest. Check subsequent replies and actual conversations.
+
+When should I enable HubSpot CRM Sync?
+Consider it if your team needs new connections and messages reflected in HubSpot. Confirm authorization, check the connected CRM account and agree which data belongs there.
+
+Where is HubSpot CRM Sync?
+Settings → Automation Preferences → Integration Sync → HubSpot CRM Sync
+
+What does HubSpot CRM Sync do?
+The preference covers pushing new connections and messages to HubSpot. Confirm the HubSpot connection under Integration, then review the sync setting and save your preferences.
+
+What is a blacklist in NetworkUp?
+It is an exclusion list for profiles or domains you want automations to avoid. Use it to record contact restrictions and reduce accidental outreach.
+
+When should I exclude a lead rather than a domain?
+If one person opts out, use an individual profile exclusion. If your organization must avoid everyone at a particular domain, use a domain exclusion and confirm the scope.
+
+Which LinkedIn activities can be logged?
+LinkedIn Activity Tracking covers profile views, post likes and comments. Review the setting in Automation Preferences and select Save Preferences after a change.
+
+Where do I control LinkedIn activity logging?
+Settings → Automation Preferences → LinkedIn Activity Tracking
+
+Does adding an exclusion undo previous messages?
+An exclusion is intended to prevent further automation. It cannot recall delivered messages. Check active workflows and any pending follow-ups separately.
+
+Where can I exclude someone from automation?
+Settings → Automation Preferences → Blacklist Management → Add to Blacklist
+
+How do I investigate a message sent after an opt-out?
+Pause affected outreach, compare the send time with the exclusion time and verify the excluded profile or domain. Escalate any mismatch with redacted evidence.
+
+Where can I review exclusions?
+In Blacklist Management, open Excluded Domains for company domains or Excluded Leads for individual profiles.
+
+How do I exclude a company instead of a single lead?
+Use a domain exclusion for a company domain or a profile exclusion for an individual. Verify the intended scope before saving and review the corresponding exclusion list.
+
+How can I check that a preference change was retained?
+Choose Save Preferences, reopen the relevant section and verify the displayed value or list. For a sync change, check the connected service separately before assuming data transferred.
+
+Why is a particular prospect being skipped?
+Check both Excluded Leads and Excluded Domains. Also review campaign eligibility and sender status. Confirm why an exclusion exists before considering any change.
+
+How do I save global automation changes?
+Use Save Preferences at the bottom of Automation Preferences. Check sender limits and hours in the campaign.

@@ -1,0 +1,103 @@
+NetworkUp | Discover database and My Files
+
+What is Discover used for?
+Discover helps you find business contacts that match your ideal customer profile. Search the database, narrow the results, review prospects and choose whether to save the search or export a list.
+
+Where is the B2B contact database?
+HOME → Discover
+
+How do I search for prospects?
+In Discover, enter a job title, keyword or company and a location or country. Choose Search. Use the Filters panel to narrow results.
+
+How would I find marketing managers at software companies?
+Search for Marketing Manager and a location. In Company, add a software industry and a size range. Apply the filters and review the job titles and employers in the results.
+
+Where do I filter people by language or time zone?
+Discover → Filters → General
+
+What is an ideal customer profile or ICP?
+An ICP describes a suitable customer using traits such as industry, company size and location. Add a target role to identify the person most likely to have the problem you solve.
+
+How do people filters differ from company filters?
+General describes the individual, such as their role or language. Company describes their employer, such as its size or industry. Combine the two to target a specific role at suitable businesses.
+
+What can I enter in General filters?
+Use job title, department, location, time zone and language to describe the people you want to reach. Select Apply Filters to update the results.
+
+What is the purpose of the Experience filter?
+Experience helps narrow a list using a person's work history. For example, use a prior employer or years of experience to find professionals familiar with a particular environment.
+
+How do I narrow a search to a particular kind of business?
+In Company, use industry, company size, revenue range or funding stage. Start with one criterion and check the results before adding more.
+
+What is an intent signal in Discover?
+An intent signal is a clue about a possible need, such as recent hiring or funding. It can help prioritize leads. Verify that the event is relevant before mentioning it in outreach.
+
+Where do I filter by company size or funding stage?
+Discover → Filters → Company
+
+When should I use Technology filters?
+Use Technology when compatibility matters. For a product that integrates with Salesforce, start with the relevant CRM criterion and verify the company's current setup before making a claim.
+
+Why do I get no matching contacts?
+Remove the most restrictive criteria first, such as recent funding or a specific tool. Try a broader job title and location, then reapply filters one at a time.
+
+How do I find companies using a particular technology?
+Open Discover → Filters → Technology. Enter relevant tools such as Salesforce, React, AWS or Marketo in the corresponding fields. Choose Apply Filters.
+
+What if a result shows a dash for an employer or industry?
+Treat the value as unknown. Check the profile before using the missing detail in a personalized message. A blank field does not prove the person lacks that attribute.
+
+What does an exported prospect file contain?
+It is a list of the prospects included in the export. In My Files, compare the file name, lead count and creation date with your intended audience before downloading or using it in a campaign.
+
+Where do I filter by years of experience or former employer?
+Discover → Filters → Experience
+
+What do the intent filters include?
+In Discover, Intent Signals includes funding period, hiring status, activity level, mention period and update period. Use them to prioritize research. Signals do not guarantee interest.
+
+Should I add one result to a campaign or export a list?
+Use the row menu for a single reviewed lead. Use Export Leads when you need a file for several contacts. Verify the intended campaign and audience before transferring records.
+
+How do I reset a database search?
+Select Clear all in Discover, then rerun a broader search. If a filter group is out of view, collapse an open group or scroll the filter panel.
+
+Where can I find companies that are hiring or recently funded?
+Discover → Filters → Intent Signals
+
+How do I reuse a search without accidentally reusing old data?
+Use the saved criteria to look for current matches. Treat a downloaded file as a snapshot of an earlier export. Check its date and verify important fields before reuse.
+
+Where can I save a prospect search?
+Discover → Save Search
+
+How do I interpret Discover results?
+Review the lead, company, location, industry, employees, status and intent columns. Status reflects the lead's stage. Intent is a separate signal. Use the Relevance selector to check sorting.
+
+How do Save Search and Export Leads differ?
+Save Search keeps the search criteria for reuse. Export Leads prepares prospect data for use outside the current results. Review the selected people before exporting.
+
+How do I open or copy a prospect's LinkedIn profile?
+In Discover, use the menu on the prospect's row and select Open LinkedIn Profile or Copy LinkedIn URL.
+
+Where do I add a Discover lead to an outreach campaign?
+Discover → Lead row menu → Add to Campaign
+
+Where do I export selected contacts?
+Select the intended results in Discover and choose Export Leads at the top. Check the selection and any confirmation before proceeding.
+
+Why is Add to Campaign unavailable?
+Check whether the lead has a usable profile and a suitable campaign exists. If the control stays disabled, ask support which requirement applies to the selected record.
+
+Where are exported prospect lists stored?
+Discover → My Files
+
+How do I return from My Files to prospect search?
+My Files → Back to Discover
+
+What can I do in My Files?
+Search by file name, use Filter, change the Newest First sort order and check lead count, creation date and status. Available file actions include downloading lists or pushing them to campaigns.
+
+Why is my export missing from My Files?
+Clear file filters and search, check the newest entries and other pages, then verify the export completed. Saving a search alone does not create an exported list.

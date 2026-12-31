@@ -1,0 +1,76 @@
+NetworkUp | Notifications, appearance and data export
+
+What can I personalize in NetworkUp?
+Settings lets you choose notification delivery, color mode and layout density. Data & Export provides a separate way to download your account information.
+
+Where is the notification center?
+Settings → Notifications
+
+How do I find unread notifications?
+Select Unread in Notifications. Switch to All to include previously read items. Use Search notifications to narrow the list.
+
+What is the difference between in-app and email notifications?
+In-app notifications appear inside NetworkUp. Email notifications are delivered by email when enabled. Set each channel according to where you want to receive alerts.
+
+Why does the notification list look empty?
+Switch to All and clear the search term. Review Notification Preferences if you expected a particular alert.
+
+Does Mark all as read turn off future alerts?
+Mark all as read updates the reading status of existing notifications. To change future delivery, open Notification Preferences and adjust the relevant channel.
+
+Why do I see in-app alerts but no emails?
+Check that Email Notifications is enabled and saved. Review your inbox filters and spam folder. If the issue persists, give support the approximate time and alert type.
+
+How do I clear unread indicators?
+Use Mark all as read on the Notifications page when you want to mark the whole list as read.
+
+How can I reduce interruptions without losing access to alerts?
+Choose the notification channel you check regularly, save the preference and use Unread to review outstanding items. Avoid marking the whole list read before checking important alerts.
+
+What is JSON and why is my account export in that format?
+JSON is a structured text format that can hold related records and settings together. Use a trusted local viewer for inspection. For a prospect list, use Discover's export workflow.
+
+How can I stop email alerts but keep in-app alerts?
+In Notification Preferences, turn off Email Notifications, leave In-App Notifications enabled and select Save.
+
+Where can I change notification delivery?
+Settings → Notifications → Notification Preferences
+
+Can I use an account JSON archive as my campaign CSV?
+The campaign uploader expects a CSV with a LinkedIn URL column. An account archive contains broader information. Prepare a separate approved lead list for the campaign.
+
+Where can I download my account data?
+Settings → Data & Export → Export JSON
+
+How should I handle a full account export?
+Save the archive in a private, approved location. It may contain account settings and business data. Share only the specific redacted information needed for a support request.
+
+What does Full Account Export provide?
+It prepares a portable JSON archive containing account information such as settings, automation rules, connected accounts and campaigns. Keep the downloaded archive private.
+
+What should I check if my JSON download does not appear?
+Check browser downloads and any blocked-download notice. Confirm you used Export JSON in Data & Export. If the issue repeats, report the error without attaching the archive.
+
+Where do I enable dark mode?
+Settings → Theme & Appearance → Color Mode → Dark
+
+Which export should I use?
+Use Data & Export for account JSON, Discover → Export Leads for prospect lists, Billing → Download Statement for billing records or Engagement Automation → Overall Analytics → Export CSV for results.
+
+Which display mode should I choose?
+Light and Dark keep a fixed color scheme. System follows your device preference. If colors change with your device theme, choose a fixed mode and save it.
+
+Does layout density change which records I have?
+Density changes spacing. Choose Compact to see more rows at once or Comfortable for more space. Check filters and pagination if a record appears missing.
+
+How do I follow the device theme?
+In Theme & Appearance, choose System under Color Mode and select Save Appearance. Select Light or Dark for a fixed mode.
+
+Where do I change interface spacing?
+Settings → Theme & Appearance → Layout Density
+
+Why did my appearance settings revert?
+Reopen Theme & Appearance, verify both Color Mode and Layout Density and select Save Appearance. If System is selected, the device theme can change the colors again.
+
+What is the difference between Compact, Default and Comfortable?
+Compact fits more information into view. Comfortable adds space between items. Default uses the standard spacing. Choose Save Appearance to keep the selection.

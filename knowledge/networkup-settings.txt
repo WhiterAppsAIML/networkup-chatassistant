@@ -1,0 +1,76 @@
+NetworkUp | Account access and LinkedIn connections
+
+What does the Account section do?
+It provides ways to connect a LinkedIn profile to NetworkUp and manage related connection settings. A linked profile can serve as the sender for outreach.
+
+How is signing into NetworkUp different from linking LinkedIn?
+A NetworkUp sign-in opens the workspace. Linking LinkedIn makes a profile available for supported LinkedIn tasks. You can see the dashboard while Account Health still reports Not Linked.
+
+Where are my NetworkUp settings?
+ADMINISTRATION → Settings
+
+What do I need before connecting a LinkedIn profile?
+Confirm that you have permission to use the profile, access to its normal verification method and approval for the chosen connection option. Use the official account setup screen.
+
+Where do I connect my LinkedIn account?
+Settings → Account
+
+What can I manage in Settings?
+Choose Account, Notifications, Automation Preferences, Data & Export or Theme & Appearance from the Settings menu.
+
+How do I choose a connection method?
+Credentials uses the standard sign-in flow. Chrome Extension uses a browser extension. Browser Cookies refers to an existing session. Follow the method approved by your organization.
+
+Which LinkedIn connection methods are visible?
+Under Account, Credentials is the recommended method. Chrome Extension and Browser Cookies appear as alternatives. Follow your organization's approved sign-in method.
+
+What if LinkedIn asks me to verify my identity?
+Complete verification personally through the official sign-in flow. Never forward verification codes or session details to a colleague or chatbot. Check account status afterward.
+
+Where is the email and password connection option?
+Settings → Account → Credentials
+
+Why might a previously linked account need attention?
+A sign-in session can expire or require verification. Review the status and on-screen instructions. Confirm the intended account before reconnecting and checking Account Health again.
+
+Where is the LinkedIn browser extension option?
+Settings → Account → Chrome Extension
+
+Which account option mentions SSO?
+Settings → Account → Browser Cookies refers to an active LinkedIn session. Treat cookies like passwords. Never share cookies, login details or one-time codes in a support message.
+
+What do host, port and protocol mean?
+The host identifies the proxy server, the port identifies its connection point and the protocol specifies the connection method. Use the values provided by your administrator.
+
+What is a proxy in LinkedIn account settings?
+A proxy is an intermediary network connection. The settings store connection information for an approved proxy. Only configure one when your organization has provided the correct details.
+
+Where are the proxy settings?
+Settings → Account → Proxy Settings
+
+Do I need to fill in proxy fields just to create a campaign draft?
+The campaign builder allows draft preparation before a sender is linked. Proxy Settings is an advanced connection option. Ask your administrator whether your environment requires it.
+
+What fields does Proxy Configuration require?
+Host / IP, Port and Protocol are required. Label, username and password are optional. Use only connection details supplied by your authorized administrator.
+
+What is the optional proxy label for?
+A label helps distinguish saved entries. Choose a recognizable name such as "Approved office connection". Keep passwords and private connection details out of the label.
+
+Which proxy protocols are shown?
+Proxy Configuration lists HTTP, HTTPS and SOCKS. Confirm the correct protocol with your administrator before using Save Proxy.
+
+How do I avoid sending from the wrong LinkedIn account?
+Before launch, compare the profile in Accounts to use with the intended sender. For Engagement Automation, verify Sender Profile at Final Review.
+
+What should I report when LinkedIn connection setup fails?
+Report the method name, time, step and redacted warning. Never attach a password, cookie, verification code, proxy credentials or an unredacted sign-in screenshot.
+
+Why does my campaign say no LinkedIn account is connected?
+Check Settings → Account first. Return to the LinkedIn Accounts step of the campaign and check Accounts to use. Review Account Health if the profile still appears unlinked.
+
+How do I check that LinkedIn is linked after setup?
+Open AI Workspace → Quick Actions → Account Health and select Analyze Again. Check the account status and findings before launching outreach.
+
+Where can I see existing proxy entries?
+Settings → Account → Proxy Settings → Saved Proxies

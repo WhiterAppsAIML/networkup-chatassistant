@@ -1,0 +1,94 @@
+NetworkUp | Lead Extractor and manual entry
+
+What does Lead Extractor do?
+Lead Extractor turns a LinkedIn source into a prospect list. Select a source, choose a connected profile and decide whether to enrich the records. Track the collection job in the extraction table.
+
+Where do I find Lead Extractor?
+HOME → Lead Extractor
+
+Where do I start a LinkedIn extraction?
+Lead Extractor → Add Lead → Choose Method
+
+When should I use Lead Extractor instead of Discover?
+Use Lead Extractor when you already have a LinkedIn search, post or Sales Navigator list. Use Discover to find contacts by criteria such as industry and job title inside NetworkUp.
+
+What does a complete extraction look like?
+For a webinar post, select People who Interacted, choose the account, paste the post URL and name the campaign. Review Add Data and Final Check. Then monitor progress and inspect the resulting leads.
+
+What if Lead Extractor shows a welcome screen?
+Choose Extract Leads to set up an extraction or Add Lead Manually to enter one prospect. The list view also offers Add Lead and Manual Lead.
+
+What is lead enrichment?
+Enrichment adds available information to a prospect record, such as a business email. Choose it when the extra field is useful for your next step. Check the result before relying on it.
+
+What are the extraction steps?
+Choose Method → Select Account → URL → Name campaign → Add Data → Final Check
+
+Why should I refine a LinkedIn search before extraction?
+The source determines the starting audience. For a regional hiring campaign, filter by role and region before copying the search URL. Check a few results for relevance.
+
+Which extraction method should I choose?
+Choose LinkedIn Search Results for a search URL, People who Interacted for a post, or Your Lead Lists for a Sales Navigator list.
+
+What is the advantage of adding a lead manually?
+Manual entry works well for a referral or one prospect you already know. You can supply the profile link and confirmed details without collecting a broader search result.
+
+Can I use a company page to add one person?
+Manual Lead expects a LinkedIn profile for an individual. Open the right person's profile and confirm their name and employer before saving the link.
+
+Does extracting post interactions send replies?
+Extraction collects leads. To configure replies to matching comments, use Engagement Automation and review the sender and reply flow separately.
+
+How do I find people who liked or commented on a post?
+Lead Extractor → Add Lead → Choose Method → People who Interacted
+
+How should I choose between post engagement and a saved list?
+Choose People who Interacted to find people engaged with a topic. Choose Your Lead Lists to work from a group you already organized in Sales Navigator.
+
+Where do I import a Sales Navigator list?
+Lead Extractor → Add Lead → Choose Method → Your Lead Lists
+
+Why does Select Account matter?
+The selected LinkedIn account must be able to access the source. A list visible to one profile may be unavailable to a different profile. Confirm the account before continuing.
+
+How do I extract a LinkedIn search?
+Apply your filters in LinkedIn. Select LinkedIn Search Results in Choose Method, select the connected account and paste the search link at the URL step.
+
+What should I verify in Final Check?
+Review the extraction method, account, source URL, campaign name and enrichment choices. Correct a wrong source before starting so unrelated contacts do not enter the list.
+
+Why is the extraction URL rejected?
+Check the method and link together. A post link belongs with People who Interacted. A single profile URL belongs in Manual Lead. Confirm the selected account can access the source.
+
+Where do I select the extraction account?
+Lead Extractor → Add Lead → Select Account
+
+What should I do if an extraction appears stuck?
+Check Progress and Status, refresh when available and confirm source access. Record the campaign name and time for support before repeating the job and potentially collecting duplicates.
+
+Why are some extracted leads missing an email address?
+The source may identify a profile without providing a business email. Check the Add Data selection and whether a match was found. Never invent an address to complete a record.
+
+What should I name an extraction campaign?
+In Name campaign, use a description you can search for later, such as "Delhi software founders, December". Include the source if you have similar lists.
+
+Where do I enable lead enrichment?
+Lead Extractor → Add Lead → Add Data
+
+What does Add Data do?
+Step 5 offers enrichment such as finding business emails. Review the options at Final Check. A matching address may not be available for every person.
+
+Where can I see extraction progress?
+Open Lead Extractor. The table shows Campaign Name, Type, Progress and Status. Use Refresh when available.
+
+Why is my extraction missing?
+Clear Search campaigns and return the selectors to All statuses and All Types. Refresh the list and check the campaign name before submitting another extraction.
+
+Where can I manually add one prospect?
+Lead Extractor → Manual Lead
+
+What details do I need to add a lead manually?
+Enter the required LinkedIn Profile URL. Add first name, last name, job title, company and optional email if known. Review the entry before choosing Save Lead.
+
+What is the difference between an extraction campaign and an outreach campaign?
+Lead Extractor builds a list from a source. Campaigns manages the sender, outreach sequence and schedule for contacting leads.
